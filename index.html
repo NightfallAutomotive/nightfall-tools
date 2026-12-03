@@ -5,12 +5,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="theme-color" content="#20242d" />
-<meta name="description" content="Tools from Nightfall Automotive: RemapData power and torque figures for your website, an ECU BIN analyser, a QR code generator, an in-browser image compressor and a SumUp statement converter for FreeAgent, QuickBooks, Sage and Xero." />
+<meta name="description" content="Tools from Nightfall Automotive: RemapData power and torque figures for your website, an ECU BIN analyser, a QR code generator, an in-browser image compressor, a SumUp statement converter for FreeAgent, QuickBooks, Sage and Xero, and Bookedin, online booking for garages." />
 <link rel="canonical" href="https://www.nightfalltools.co.uk/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.nightfalltools.co.uk/" />
 <meta property="og:title" content="Nightfall Tools | Nightfall Automotive" />
-<meta property="og:description" content="Tools from Nightfall Automotive: RemapData power and torque figures for your website, an ECU BIN analyser, a QR code generator, an in-browser image compressor and a SumUp statement converter for FreeAgent, QuickBooks, Sage and Xero." />
+<meta property="og:description" content="Tools from Nightfall Automotive: RemapData power and torque figures for your website, an ECU BIN analyser, a QR code generator, an in-browser image compressor, a SumUp statement converter for FreeAgent, QuickBooks, Sage and Xero, and Bookedin, online booking for garages." />
 <meta property="og:image" content="https://www.nightfalltools.co.uk/assets/apple-touch-icon.png" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
@@ -40,12 +40,36 @@
 	</header>
 
 	<main>
-		<section class="hero" aria-labelledby="page-title">
-			<h1 id="page-title" class="sr-only">Nightfall Tools</h1>
-			<p class="intro">Handy tools from Nightfall Automotive, all in your browser.</p>
-		</section>
+		<h1 id="page-title" class="sr-only">Nightfall Tools</h1>
 
 		<ul class="tools" id="tools">
+			<li class="tool" id="tool-bookedin" style="--accent: var(--yellow)">
+				<button type="button" class="tool-head" aria-expanded="true" aria-controls="tool-bookedin-body">
+					<span class="tool-icon" aria-hidden="true"><i class="tool-logo is-bookedin"></i></span>
+					<span class="tool-name">Bookedin</span>
+					<span class="tool-host">bookedin.dev</span>
+					<span class="tool-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg></span>
+				</button>
+				<div class="tool-body" id="tool-bookedin-body">
+					<div class="tool-inner">
+						<div class="tool-copy">
+							<p class="tool-text">Online bookings, job cards, invoices and customer texts in one place, for garages, tuners and mobile mechanics.</p>
+							<ul class="tool-points">
+							<li>Customers book online at your own booking address</li>
+							<li>Workshop calendar, job cards and invoices together</li>
+							<li>£14.99 a month, 14 days free, no card needed</li>
+							</ul>
+							<a class="tool-open" href="https://bookedin.dev/" target="_blank" rel="noopener">Open Bookedin <span aria-hidden="true">→</span><span class="sr-only"> (opens in a new tab)</span></a>
+						</div>
+						<div class="tool-shots">
+							<img class="shot-desktop shot-dark" src="assets/shots/bookedin-desktop.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Bookedin on a computer screen" />
+							<img class="shot-desktop shot-light" src="assets/shots/bookedin-desktop-light.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Bookedin on a computer screen" />
+							<img class="shot-mobile shot-dark" src="assets/shots/bookedin-mobile.webp" width="585" height="1170" loading="lazy" decoding="async" alt="Bookedin on a phone" />
+							<img class="shot-mobile shot-light" src="assets/shots/bookedin-mobile-light.webp" width="585" height="1170" loading="lazy" decoding="async" alt="Bookedin on a phone" />
+						</div>
+					</div>
+				</div>
+			</li>
 			<li class="tool" id="tool-remapdata" style="--accent: var(--blue)">
 				<button type="button" class="tool-head" aria-expanded="true" aria-controls="tool-remapdata-body">
 					<span class="tool-icon is-tile" aria-hidden="true"><img src="assets/logo/remapdata.svg" alt="" width="44" height="44" /></span>
